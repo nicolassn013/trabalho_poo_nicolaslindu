@@ -162,6 +162,8 @@ Regra de status que defini:
 cd trabalho_poo_nicolaslindu/dispositivo_cpp
 g++ -std=c++17 src/*.cpp -Iinclude -o eb70 && ./eb70
 ```
+cd /workspaces/trabalho_poo_nicolas/trabalho_poo_nicolaslindu/dispositivo_cpp
+g++ -std=c++17 src/*.cpp -Iinclude -o eb70 && ./eb70
 
 Isso gera o executável `eb70` e o arquivo `leituras.jsonl` com todas as leituras.
 
@@ -171,6 +173,8 @@ Isso gera o executável `eb70` e o arquivo `leituras.jsonl` com todas as leitura
 cd trabalho_poo_nicolaslindu/supervisor_python
 python importar.py
 ```
+cd /workspaces/trabalho_poo_nicolas/trabalho_poo_nicolaslindu/supervisor_python
+python importar.py
 
 Lê o `leituras.jsonl` gerado pelo C++ e persiste no `leituras.db`.
 
@@ -185,6 +189,12 @@ python -m streamlit run app.py \
   --server.enableCORS false \
   --server.enableXsrfProtection false
 ```
+python -m streamlit run app.py \
+  --server.address 0.0.0.0 \
+  --server.port 8501 \
+  --server.headless true \
+  --server.enableCORS false \
+  --server.enableXsrfProtection false
 
 
 ## Funcionalidades do Dashboard
