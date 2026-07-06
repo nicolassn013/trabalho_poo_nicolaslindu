@@ -190,8 +190,8 @@ python -m streamlit run app.py \
   --server.enableXsrfProtection false
 ```
 cd /workspaces/trabalho_poo_nicolas/trabalho_poo_nicolaslindu/supervisor_python
+source .venv/bin/activate
 python -m streamlit run app.py --server.address 0.0.0.0 --server.port 8501 --server.headless true --server.enableCORS false --server.enableXsrfProtection false
-http://localhost:8501
 
 
 ## Funcionalidades do Dashboard
