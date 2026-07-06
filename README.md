@@ -193,7 +193,11 @@ cd /workspaces/trabalho_poo_nicolas/trabalho_poo_nicolaslindu/supervisor_python 
 source .venv/bin/activate &&
 python -m pip install pandas streamlit
 
-ou cd /workspaces/trabalho_poo_nicolas/trabalho_poo_nicolaslindu/supervisor_python && \
+ou
+
+cd /workspaces/trabalho_poo_nicolas/trabalho_poo_nicolaslindu/supervisor_python && python3 -m venv .venv && source .venv/bin/activate && python -m pip install --upgrade pip && python -m pip install pandas streamlit
+
+cd /workspaces/trabalho_poo_nicolas/trabalho_poo_nicolaslindu/supervisor_python && \
 source .venv/bin/activate && \
 python -m pip install pandas streamlit
   
