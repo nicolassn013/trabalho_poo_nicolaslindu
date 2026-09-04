@@ -68,7 +68,7 @@ LigarBombaCommand cmd(bomba);
 cmd.executar();   // liga
 cmd.desfazer();   // desliga
 ```
-
+OBS: usar os padrões de projeto "Strategy" e "Observer".
 
 ## Tecnologias Utilizadas
 
@@ -132,7 +132,7 @@ trabalho_poo_nicolaslindu/
     ├── importar.py                   - orquestrador do pipeline real
     └── testar_persistencia.py
 ```
-
+OBS: falta de tanques.
 
 ## Sensores Implementados
 
